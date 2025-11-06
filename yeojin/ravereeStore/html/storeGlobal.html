@@ -4,27 +4,32 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/font.css" />
-    <link rel="stylesheet" href="css/store.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/font.css" />
+    <link rel="stylesheet" href="../css/store.css" />
+    <script src="../js/storeGlobal.js" defer></script>
   </head>
   <body>
     <div class="store">
       <div class="store__first">
         <h2>STORE</h2>
         <ul>
-          <li><a href="storeKorea.html">KOREA</a></li>
+          <li id="korea">
+            <!-- <a href="storeKorea.html"></a> -->
+            KOREA
+          </li>
           <li id="global" class="seleted">
-            <a href="storeGlobal.html">GLOBAL</a>
+            <!-- <a href="storeGlobal.html"></a> -->
+            GLOBAL
           </li>
         </ul>
       </div>
 
-      <div class="store__list padding">
+      <div id="storeLists" class="store__list padding">
         <h1 class="globalName">EREWHON</h1>
 
         <article id="articleFirst">
-          <div>
+          <!-- <div>
             <picture><img src="img/global_store02.jpg" alt="" /></picture>
             <h2>Beverly Hills</h2>
             <p>339 N Beverly Dr Beverly Hills CA 90210</p>
@@ -92,7 +97,7 @@
             <h2>Grove</h2>
             <p>7660 Beverly Blvd Los Angeles CA 90036</p>
             <p>+ 323-937-0777 / 7:00 - 23:00</p>
-          </div>
+          </div> -->
         </article>
       </div>
 
@@ -100,7 +105,7 @@
         <h1 class="globalName">GOOP</h1>
 
         <article id="articleSecond">
-          <div>
+          <!-- <div>
             <picture><img src="img/global_store13.jpg" alt="" /></picture>
             <h2>Bond Street, NY</h2>
             <p>25 Bond St, New York, NY 10012</p>
@@ -119,18 +124,18 @@
             <h2>Sag Harbor, NY</h2>
             <p>4 Bay St., Sag Harbor</p>
             <p>+ 631-808-3930 / Mon~Sat 16:00 - 18:00 / Sun 11:00 - 17:00</p>
-          </div>
+          </div> -->
         </article>
       </div>
 
-      <div class="store__bottom padding">
+      <div id="storeBottom" class="store__bottom padding">
         <h1>ONLINE</h1>
 
         <article id="articleThird">
-          <div>
+          <!-- <div>
             <h2>Saks fifth Avenue</h2>
             <p>saksfifthavenue.com</p>
-          </div>
+          </div> -->
         </article>
       </div>
     </div>
